@@ -3,6 +3,7 @@ import { Search, Sparkles } from 'lucide-react'
 import { useMemo, useState } from 'react'
 
 import { CommandPalette } from '@/components/command-palette'
+import { GithubIcon } from '@/components/icons/brand-icons'
 import { PageContainer } from '@/components/page-container'
 import { ResourceCard } from '@/components/resource-card'
 import { SiteHeader } from '@/components/site-header'
@@ -142,8 +143,17 @@ function HomeHub() {
       </main>
 
       <footer className="border-t border-border/60 py-6">
-        <PageContainer className="flex flex-col items-center justify-between gap-2 text-[11px] text-muted-foreground sm:flex-row">
+        <PageContainer className="flex flex-col items-center justify-between gap-3 text-[11px] text-muted-foreground sm:flex-row">
           <span>Otherside · hub de recursos</span>
+          <a
+            href="https://github.com/juliochiuchi/"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex cursor-pointer items-center gap-1.5 transition-colors hover:text-foreground"
+          >
+            <GithubIcon className="size-3.5" />
+            GitHub
+          </a>
           <span className="tabular-nums">
             {allResources.length} recursos catalogados
           </span>
